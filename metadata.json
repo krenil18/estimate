@@ -1,0 +1,6 @@
+{
+  "name": "Aura Jewelry Estimator",
+  "description": "AI-powered jewelry weight estimation for silver, gold, and platinum based on images and dimensions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

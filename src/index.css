@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+  --color-min-bg: #F3F4F6;
+  --color-min-card: #FFFFFF;
+  --color-min-text: #111827;
+  --color-min-muted: #6B7280;
+  --color-min-border: #E5E7EB;
+  --color-min-field: #F9FAFB;
+  --color-min-accent: #3B82F6;
+  --color-min-input-border: #D1D5DB;
+}
+
+body {
+  @apply bg-min-bg text-min-text font-sans antialiased;
+}
+
+.card {
+  @apply bg-min-card rounded-xl border border-min-border p-6 shadow-sm;
+}
+
+.label {
+  @apply block text-[11px] font-bold text-min-muted uppercase tracking-wider mb-2;
+}
+
+input {
+  @apply w-full px-3 py-2 bg-white border border-min-input-border rounded-md text-sm focus:outline-none focus:ring-1 focus:ring-min-accent focus:border-min-accent transition-all shrink-0;
+}
+
+table {
+  @apply w-full border-collapse;
+}
+
+th {
+  @apply text-left text-[10px] font-bold text-min-muted uppercase tracking-wider py-3 px-4 border-b border-min-border;
+}
+
+td {
+  @apply py-4 px-4 text-sm border-b border-min-border;
+}
+
+.badge {
+  @apply inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider;
+}
+
+.badge-diamond {
+  @apply bg-blue-50 text-blue-700;
+}
+
+.badge-metal {
+  @apply bg-gray-100 text-gray-700;
+}
